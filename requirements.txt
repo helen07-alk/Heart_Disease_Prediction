@@ -1,6 +1,8 @@
 
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
 streamlit
-torch
+torch==2.14.1
 pennylane
 scikit-learn==1.6.1
 joblib
